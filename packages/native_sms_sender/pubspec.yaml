@@ -1,0 +1,24 @@
+name: native_sms_sender
+description: >
+  Envoi de SMS via SmsManager, en utilisant le contexte applicatif (pas
+  l'Activity) — fonctionne donc aussi depuis un isolate d'arrière-plan
+  (flutter_background_service) où aucune Activity n'est attachée, contrairement
+  aux plugins d'envoi SMS classiques (telephony, telephony_sms) qui échouent
+  silencieusement ("Permission Denied") dans ce cas précis.
+version: 0.0.1
+publish_to: 'none'
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+  flutter: '>=3.3.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+flutter:
+  plugin:
+    platforms:
+      android:
+        package: com.example.native_sms_sender
+        pluginClass: NativeSmsSenderPlugin

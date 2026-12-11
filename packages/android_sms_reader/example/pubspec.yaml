@@ -1,0 +1,28 @@
+name: android_sms_reader_example
+description: "Demonstrates how to use the android_sms_reader plugin."
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+environment:
+  sdk: ^3.5.3
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  android_sms_reader:
+    path: ../
+
+  cupertino_icons: ^1.0.8
+  permission_handler: ^12.0.1
+
+dev_dependencies:
+  integration_test:
+    sdk: flutter
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
+
+  uses-material-design: true
